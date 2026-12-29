@@ -1,0 +1,8 @@
+plugins{id "com.android.application"}
+android{namespace "com.readingroom.app"
+ compileSdk 34
+ defaultConfig{applicationId "com.readingroom.app"
+  minSdk 26
+  targetSdk 34
+  versionCode 1
+  versionName "1.0"}}
